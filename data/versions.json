@@ -1,0 +1,4 @@
+[
+  {"api_identifier":"oncotree_latest_stable","description":"This is the latest approved version for public use.","release_date":"2026-11-20","visible":true},
+  {"api_identifier":"oncotree_2026_11_20","description":"Stable OncoTree released on date 2026-11-20","release_date":"2026-11-20","visible":false}
+]
