@@ -1,7 +1,7 @@
 # OncoTree (static site)
 
 A temporary static copy of the [OncoTree](https://oncotree.mskcc.org) website, served with GitHub Pages:
-https://jjgao.github.io/oncotree-public/
+https://static.oncotree.org/
 
 - Contains the latest stable release only (`oncotree_2026_11_20`): [data/tree.json](data/tree.json)
 - There is no API here.
